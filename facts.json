@@ -10,8 +10,17 @@
     "excluded_small_tumors": 22,
     "source": "NSCLC-Radiomics (TCIA)"
   },
-  "groups": { "A": null, "B": null, "C": null, "mapping_rule": "median tumor volume ascending" },
-  "clustering": { "algorithm": "K-means", "silhouette": null, "bootstrap_stability": null },
+  "groups": {
+    "A": 173,
+    "B": 154,
+    "C": 94,
+    "mapping_rule": "median tumor volume ascending"
+  },
+  "clustering": {
+    "algorithm": "K-means",
+    "silhouette": 0.3751,
+    "bootstrap_stability": 0.95
+  },
   "segmentation": {
     "architecture": "3D Residual U-Net",
     "parameters": 8954876,
@@ -21,12 +30,25 @@
     "lung_dice": 0.9532,
     "gtv_dice": 0.6419,
     "cord_dice": 0.8227,
-    "mean_dice": 0.8060,
+    "mean_dice": 0.806,
     "cord_hd95_mm": 5.05,
     "gtv_hd95_mm": 16.46
   },
-  "runtime": { "device": "CPU", "inference_seconds": null, "measured": false },
-  "impact": { "n_cases": null, "cord_margin_delta_mm": null, "range_shift_mm": null, "is_dose_calculation": false },
-  "survival": { "n_with_followup": null, "logrank_p": null, "causal_claim": false },
+  "runtime": {
+    "device": "CPU",
+    "inference_seconds": null,
+    "measured": false
+  },
+  "impact": {
+    "n_cases": null,
+    "cord_margin_delta_mm": null,
+    "range_shift_mm": null,
+    "is_dose_calculation": false
+  },
+  "survival": {
+    "n_with_followup": 421,
+    "logrank_p": null,
+    "causal_claim": false
+  },
   "positioning": "assists OAR contouring and analyzes physician-defined tumor; no diagnosis, no dose prescription"
 }
